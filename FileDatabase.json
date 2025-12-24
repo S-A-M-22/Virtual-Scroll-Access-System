@@ -1,0 +1,29 @@
+{
+    "uploadCount": 1,
+    "files": [
+        {
+            "UploadDate": "22/10/24",
+            "Username": "Admin",
+            "UserId": 0,
+            "Filename": "alice.bin",
+            "IdNo": 1,
+            "DownloadCount": 0
+        },
+        {
+            "UploadDate": "22/10/24",
+            "Username": "Admin",
+            "UserId": 0,
+            "Filename": "Alice in Wonderlands.bin",
+            "IdNo": 2,
+            "DownloadCount": 0
+        },
+        {
+            "UploadDate": "22/10/24",
+            "Username": "Admin",
+            "UserId": 0,
+            "Filename": "hello.bin",
+            "IdNo": 3,
+            "DownloadCount": 0
+        }
+    ]
+}

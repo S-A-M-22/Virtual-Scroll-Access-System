@@ -1,0 +1,56 @@
+{"users": [
+    {
+        "password": "S2FudXBhc3N3b3JkMTIz",
+        "emailAddress": "kanu@email.com",
+        "phoneNumber": "0412345678",
+        "fullName": "Kanu Giardian",
+        "type": "NORMAL",
+        "userID": 15,
+        "username": "kanu"
+    },
+    {
+        "password": "R2VuZXJpY1Bhc3N3b3JkMTIz",
+        "emailAddress": "normal@email.com",
+        "phoneNumber": "0434567890",
+        "fullName": "Normal User",
+        "type": "NORMAL",
+        "userID": 1,
+        "username": "totallynormal"
+    },
+    {
+        "password": "Tm9ybWFudXNlcjEyMw==",
+        "emailAddress": "norm@email.com",
+        "phoneNumber": "1234567890",
+        "fullName": "Norman Man",
+        "type": "NORMAL",
+        "userID": 32,
+        "username": "norman"
+    },
+    {
+        "password": "QWRtaW5wYXNzd29yZDEyMw==",
+        "emailAddress": "admin@email.com",
+        "phoneNumber": "1234567890",
+        "fullName": "Admin",
+        "type": "ADMIN",
+        "userID": 0,
+        "username": "Admin"
+    },
+    {
+        "password": "Tm93YXltYW4xMjM=",
+        "emailAddress": "noway@email.com",
+        "phoneNumber": "1234567890",
+        "fullName": "NO WAY",
+        "type": "NORMAL",
+        "userID": 66,
+        "username": "noway"
+    },
+    {
+        "password": "SGVsbG9ob3cxMjM=",
+        "emailAddress": "hello@email.com",
+        "phoneNumber": "1234567890",
+        "fullName": "hello how",
+        "type": "NORMAL",
+        "userID": 1231,
+        "username": "hello123"
+    }
+]}
